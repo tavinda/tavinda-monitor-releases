@@ -1,8 +1,8 @@
 {
-  "version": "0.3.10",
-  "url": "https://github.com/tmiller281/tavinda-monitor-releases/releases/download/v0.3.10/TavindaMonitor-Setup-0.3.10.exe",
-  "sha256": "54c42d8514bafa295c6425208323ce097910b4a0b1710ae9276aa5ec7c51f593",
-  "notes": "Fixed in this version: opening hours can now be set for each day of the week, with closed days (Settings - Restaurant); the 24 hour and 7 day charts shade the hours you are closed in grey; Units - Use opening hours also ticks the days you are open; corrective actions are no longer printed on the HACCP sheet for now (they are still recorded). Not fixed yet (known): the installer does not let you choose the install folder; the installer shows a plain Windows icon on the taskbar; the licence agreement does not yet name the company.",
+  "version": "0.3.11",
+  "url": "https://github.com/tavinda/tavinda-monitor-releases/releases/download/v0.3.11/TavindaMonitor-Setup-0.3.11.exe",
+  "sha256": "8b71752c2f62bc355561530c37e6c52c9c52f73fa61a8502db77a6a1400d9f14",
+  "notes": "Updates now come from the new Tavinda download address. Nothing changes for you.",
   "min_version": "0.0.0",
-  "signature": "8N1yN6DpXz4PVk4DblSrfyBAHZvGe8iMUqPUZOeiBYYUn+e6fMVxSK9GsC/nrpsqrLNCIodNgifU5WSXgf2GBw=="
+  "signature": "5jtJpYowRMAFsl9P63Vr+pzIc45lLCLgwHfnslxEjb+ByPous+NPeW9ad6UARJ2sbef6+0uuqo/vQZuIlTbPCA=="
 }
