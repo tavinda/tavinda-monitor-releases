@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/tavinda/tavinda-monitor-releases/releases/download/v0.4.0/TavindaMonitor-Setup-0.4.0.exe",
-  "sha256": "d3063ef8068fffabdf1c899f5ba59708d257bd0a1d6f45fa2b6b4a3e82245bac",
-  "notes": "0.4.0: Bluetooth sensors. New 'Add a device' page (Units → Add a device) for RuuviTag Pro, Inkbird IBS-TH2 Plus (with or without its probe) and Xiaomi Mi Temperature and Humidity Monitor 2: setup steps, find it, name it. New sensors start 'on trial': recorded on the HACCP sheet (marked trial) but no alerts until you press Finish trial. Battery level on each sensor, and a low-battery alert once off trial. An unplugged Inkbird probe is shown as unplugged and never logs the room temperature. Known gaps: Shelly BLU H&T not listed yet; Bluetooth range in the kitchen not tested yet (Pill relay may be needed); a Bluetooth adapter pulled out while running can take up to 10 minutes to show 'No Bluetooth'; battery alerts are English plain text; sensor-offline alerts go to everyone, not just the unit's area.",
+  "version": "0.4.1",
+  "url": "https://github.com/tavinda/tavinda-monitor-releases/releases/download/v0.4.1/TavindaMonitor-Setup-0.4.1.exe",
+  "sha256": "911fa81d8c1e00b2962926137c2306093fdaf7b9b2362805e352eefc185c95b3",
+  "notes": "Install now shows what is happening: waiting, downloading with a percentage, installing, then 'Updated to …'. If the window was open, it opens again by itself after the update. If an update fails, the reason is shown in the same place. Not fixed yet: this update itself (to 0.4.1) still installs without progress — progress starts from the next one; during the download the window keeps returning to the Updating page; Bluetooth: a pulled-out Bluetooth dongle can show 'running' for up to 10 minutes, and sensor-offline alerts go to everyone rather than the unit's area.",
   "min_version": "0.0.0",
-  "signature": "q8z5zOm/242JRmwxGO9nxejhiCHRuvDRA7k2DnMdfgrF2Vql5FPX6pX25tCHs1MDEJyCOlQl1xckJPR9bG/1AQ=="
+  "signature": "MDmVRU1natdpAfiCtMQh17SusO4cisFz/MqtUPCp5J434C0xZuj3Z63QWWrLjTwU4hez6yNu9NRJ1QdQvppnBQ=="
 }
