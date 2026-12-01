@@ -1,8 +1,8 @@
 {
-  "version": "0.4.1",
-  "url": "https://github.com/tavinda/tavinda-monitor-releases/releases/download/v0.4.1/TavindaMonitor-Setup-0.4.1.exe",
-  "sha256": "911fa81d8c1e00b2962926137c2306093fdaf7b9b2362805e352eefc185c95b3",
-  "notes": "Install now shows what is happening: waiting, downloading with a percentage, installing, then 'Updated to …'. If the window was open, it opens again by itself after the update. If an update fails, the reason is shown in the same place. Not fixed yet: this update itself (to 0.4.1) still installs without progress — progress starts from the next one; during the download the window keeps returning to the Updating page; Bluetooth: a pulled-out Bluetooth dongle can show 'running' for up to 10 minutes, and sensor-offline alerts go to everyone rather than the unit's area.",
+  "version": "0.4.2",
+  "url": "https://github.com/tavinda/tavinda-monitor-releases/releases/download/v0.4.2/TavindaMonitor-Setup-0.4.2.exe",
+  "sha256": "3c6107af70c72af9a0adebf87841e1ec5abb7dfcc681feabcb03b5b40ec425ce",
+  "notes": "Fixed: Shelly probe units can now be put on trial (recorded on the HACCP sheet, no alerts) from the unit page. Install now when there is nothing to install says why straight away instead of waiting. The Updates card shows 'Updated to …' after an update, not 'Installing…'. Bluetooth: a pulled-out dongle shows 'no Bluetooth' within about 2 minutes and is logged once; a probe plugged into an Inkbird added without one is explained on the unit page and in the alert; battery alerts come in the reader's language by email and Telegram; battery and Bluetooth-sensor alerts go to that unit's area (Shelly Pill alerts still go to everyone). Not fixed yet: the window and Install-now changes in this version only work from the next update — this update to 0.4.2 runs the 0.4.1 update code; WhatsApp battery alerts are still in English; Find it can still hand Bluetooth back to the Add-a-Pill wizard a moment before the cancelled read has disconnected; leaving the Updating page right after the window reopened can pull you back once.",
   "min_version": "0.0.0",
-  "signature": "MDmVRU1natdpAfiCtMQh17SusO4cisFz/MqtUPCp5J434C0xZuj3Z63QWWrLjTwU4hez6yNu9NRJ1QdQvppnBQ=="
+  "signature": "9aKwz+U9YvdVQ9OFeQiJCU3y86cb5y/m4ueVR11ICcgX/Ek/Jo1UQy9v79sXR8INYElNymnVk7g7srA+vgfqAg=="
 }
